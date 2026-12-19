@@ -8,7 +8,7 @@ YOLOv8n 检测 + 卡尔曼滤波状态预测，包含模型离线编译 + 板端
 
 ## Demo 演示
 
-<video src="./demo/1.mp4" width="640" controls></video>
+<video src="demo/1.mp4" width="640" controls></video>
 
 
 
