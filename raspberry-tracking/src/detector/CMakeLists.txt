@@ -1,0 +1,3 @@
+add_library(detector_lib STATIC detector.cpp)
+target_include_directories(detector_lib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(detector_lib PRIVATE project_includes opencv_core opencv_dnn opencv_imgproc)

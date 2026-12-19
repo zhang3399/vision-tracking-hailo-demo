@@ -1,0 +1,5 @@
+# 额外手动安装（官网下载 whl）
+# 下载：hailo_dataflow_compiler-3.30.0-py3-none-linux_x86_64.whl
+# 安装命令：
+# pip install hailo_dataflow_compiler-3.30.0-py3-none-linux_x86_64.whl
+

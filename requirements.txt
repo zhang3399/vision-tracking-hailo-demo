@@ -1,0 +1,8 @@
+opencv-python
+numpy
+matplotlib
+jax==0.4.13
+jaxlib==0.4.13
+# 其他辅助
+tqdm
+pillow

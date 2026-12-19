@@ -1,0 +1,55 @@
+# C++ / CMake 编译产物
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+*.elf
+compile_commands.json
+
+# Hailo 相关
+*.hef
+*.hailo
+calib_images/
+calib_npy/
+calibration_cache/
+
+#raspberry-tracking相关
+*.jpg
+*.png
+*.onnx
+*.hef
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+requirements-lock.txt
+*.npz
+*.npy
+
+# 日志、临时文件
+downloads/*.whl
+*.log
+*.txt.tmp
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.bak
+
+# VS Code 本地配置
+.vs/
+.vscode/
